@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\Actividad6_OpenGL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|solutionrelative:Actividad6_OpenGL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\tesc.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|solutionrelative:tesc.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\tese.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|solutionrelative:tese.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\fragment.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|solutionrelative:fragment.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\vertex.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{74BCAC4F-A44E-4383-A291-40C06F428959}|Actividad6_OpenGL.vcxproj|solutionrelative:vertex.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "tesc.shader",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\tesc.shader",
+              "RelativeDocumentMoniker": "tesc.shader",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\tesc.shader",
+              "RelativeToolTip": "tesc.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T18:19:02.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "tese.shader",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\tese.shader",
+              "RelativeDocumentMoniker": "tese.shader",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\tese.shader",
+              "RelativeToolTip": "tese.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T18:11:07.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fragment.shader",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\fragment.shader",
+              "RelativeDocumentMoniker": "fragment.shader",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\fragment.shader",
+              "RelativeToolTip": "fragment.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T18:10:21.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "vertex.shader",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\vertex.shader",
+              "RelativeDocumentMoniker": "vertex.shader",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\vertex.shader",
+              "RelativeToolTip": "vertex.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T18:09:15.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Actividad6_OpenGL.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\Actividad6_OpenGL.cpp",
+              "RelativeDocumentMoniker": "Actividad6_OpenGL.cpp",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Deep state\\UVM\\4to grado\\Programaci\u00F3n Para Videojuegos\\Actividad 6\\A6\\Actividad6_OpenGL\\Actividad6_OpenGL.cpp",
+              "RelativeToolTip": "Actividad6_OpenGL.cpp",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAMEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-17T01:18:25.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
